@@ -1,0 +1,16 @@
+name: otaku_pulse
+description: OTAKU PULSE - 動漫、Cosplay 與 J-POP 情報中樞（120Hz 原生 RSS 節能版）
+publish_to: 'none'
+version: 1.1.0+2
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+  xml: ^6.5.0
+
+flutter:
+  uses-material-design: true
